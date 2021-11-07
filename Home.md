@@ -1,5 +1,4 @@
 Welcome to the my-content-repo wiki!
 
 
-This is a box.
-{: .Box}
+This is a box.{: .Box}
